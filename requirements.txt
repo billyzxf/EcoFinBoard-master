@@ -1,0 +1,10 @@
+akshare
+pandas
+numpy
+backtrader
+plotly
+matplotlib
+streamlit
+openpyxl
+reportlab
+seaborn
